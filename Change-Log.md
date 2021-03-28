@@ -1,3 +1,8 @@
+Unreleased Changes
+
+* Updated compatibility to Starsector version 0.95a
+
+
 1.1.2
 
 * Fixed a problem that will cause Version Checker support to break on 1 June 2020
