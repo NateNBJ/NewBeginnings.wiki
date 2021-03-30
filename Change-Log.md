@@ -1,4 +1,4 @@
-Unreleased Changes
+1.2.0
 
 * Updated compatibility to Starsector version 0.95a
 
